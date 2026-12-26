@@ -12,6 +12,13 @@ body {
     height: 100vh;
 }
 
+main{
+    display: flex;
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 10px;
+}
+
 .container {
     height: 500px;
     width: 500px;

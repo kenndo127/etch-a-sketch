@@ -1,12 +1,18 @@
 const container = document.querySelector("#container");
 const button = document.querySelector("#btn");
-let n = 4;
+let gridSize = 4;
 
-createGrid(n);
+createGrid(gridSize);
 
 button.addEventListener('click', () => {
-    n = prompt("Enter your grid size: ");
-    createGrid(n);
+    gridSize = Number(prompt("Enter your grid size: "));
+
+    if(gridSize >= 1 && gridSize <= 100 && Number.isInteger(gridSize)){
+        createGrid(gridSize);
+    } else {
+        alert("Enter a valid number between 1 and 100");
+    }
+
 });
 
 function createGrid(n){
@@ -33,8 +39,7 @@ function colorSquares(){
         const b = Math.floor(Math.random() * 256);
 
         square.addEventListener("mouseenter", () => {
-            //square.style.backgroundColor = `rgb(${r}, ${g}, ${b})`;
-            square.style.backgroundColor = `black`;
+            square.style.backgroundColor = `rgb(${r}, ${g}, ${b})`;
         });
 
         square.addEventListener("mouseleave", () => {});
