@@ -15,7 +15,6 @@ body {
 .container {
     height: 500px;
     width: 500px;
-    /* border: 2px solid black; */
     display: flex;
     flex-wrap: wrap;
 }
@@ -23,10 +22,10 @@ body {
 .container > div {
     background-color: brown;
     border: 1px solid white;
-    width: 125px;
-    height: 125px;
+    /* width: 125px;
+    height: 125px; */
 }
 
-.container > div:hover {
+/* .container > div:hover {
     background-color: rgba(255, 255, 255, 1);
-}
+} */
